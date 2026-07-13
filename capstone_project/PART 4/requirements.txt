@@ -1,0 +1,5 @@
+pandas
+requests
+joblib
+jsonschema
+scikit-learn==1.6.1

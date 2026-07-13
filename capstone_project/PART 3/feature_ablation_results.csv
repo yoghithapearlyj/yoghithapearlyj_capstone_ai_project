@@ -1,0 +1,3 @@
+Model,ROC-AUC
+Random Forest (All Features),0.7819488696032486
+Random Forest (Reduced),0.7791676943771312
